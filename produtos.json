@@ -85,7 +85,7 @@
         "preco": 61.73
       }
     ],
-    "conferidoEm": "2026-12-22"
+    "conferidoEm": "2026-12-23"
   },
   {
     "id": "robo-aspirador-s40",
@@ -351,9 +351,13 @@
       {
         "data": "2026-12-22",
         "preco": 1795
+      },
+      {
+        "data": "2026-12-23",
+        "preco": 2060
       }
     ],
-    "conferidoEm": "2026-12-22"
+    "conferidoEm": "2026-12-23"
   },
   {
     "id": "cesto-roupa-bambu",
@@ -401,7 +405,7 @@
         "preco": 57.99
       }
     ],
-    "conferidoEm": "2026-12-22"
+    "conferidoEm": "2026-12-23"
   },
   {
     "id": "saco-vacuo-magnow",
@@ -569,7 +573,7 @@
         "preco": 189.91
       }
     ],
-    "conferidoEm": "2026-12-22"
+    "conferidoEm": "2026-12-23"
   },
   {
     "id": "cortador-legumes-16",
@@ -623,9 +627,13 @@
       {
         "data": "2026-12-22",
         "preco": 38.9
+      },
+      {
+        "data": "2026-12-23",
+        "preco": 38
       }
     ],
-    "conferidoEm": "2026-12-22"
+    "conferidoEm": "2026-12-23"
   },
   {
     "id": "escorredor-2-andares",
@@ -697,6 +705,6 @@
         "preco": 118.84
       }
     ],
-    "conferidoEm": "2026-12-22"
+    "conferidoEm": "2026-12-23"
   }
 ]
